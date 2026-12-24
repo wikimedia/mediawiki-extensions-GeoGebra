@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"geogebra-desc": "صفحیاں تے [http://www.geogebra.org GeoGebra] ایپلٹ شامل کرو",
+	"geogebra-nojava": "مہربانی کرکے اے صفحہ ورتݨ کیتے $1 انسٹال کرو۔",
+	"geogebra-missing-parameter": "گم پیرامیٹر (width یا height یا ggbBase64)۔",
+	"geogebra-file-not-found": "فائل $1 کائنی لبھی۔",
+	"geogebra-error": "GeoGebra MediaWiki توسیع وچ نقص: <em>$1</em>"
+}
